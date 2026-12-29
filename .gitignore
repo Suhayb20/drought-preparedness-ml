@@ -1,0 +1,10 @@
+# survey answers: not public, see "Data" in README.md
+Book2.xlsx
+Drought LAST RESULT.xlsx
+*.joblib
+
+# made by the code or downloaded separately
+ML_comparison/outputs/
+*.pdf
+__pycache__/
+.venv/

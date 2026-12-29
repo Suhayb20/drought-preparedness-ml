@@ -1,0 +1,9 @@
+Comparison (weighted F1),Mean difference,SD of differences,Corrected t (df = 29),p
+"RF − SVM, main analysis",0.0258,0.064,0.757,0.455
+"RF − ANN, main analysis",0.0314,0.0572,1.03,0.312
+"SVM − ANN, main analysis",0.0056,0.0729,0.143,0.887
+"RF − LR, main analysis",0.0196,0.0446,0.824,0.417
+RF with BI − RF without BI,0.0324,0.0527,1.152,0.259
+SVM with BI − SVM without BI,0.0046,0.0602,0.143,0.887
+ANN with BI − ANN without BI,0.0672,0.0847,1.487,0.148
+LR with BI − LR without BI,0.0305,0.0491,1.165,0.253
